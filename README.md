@@ -1,6 +1,6 @@
 # AI-Assisted Attendance System
 
-Nathan Patel & Haripriya Kotapati — Team 7
+Nathan Patel & Haripriya Kotapati
 
 A Streamlit web app where students check in to class by face. It recognises enrolled students and
 uses a **Support Vector Machine** to reject printed photos and screen replays (spoofing).
