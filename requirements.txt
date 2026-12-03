@@ -1,0 +1,15 @@
+streamlit>=1.45
+# dlib: prebuilt wheels (no C++ compiler needed). If pip can't find a wheel for your
+# platform, use `pip install dlib` instead (needs CMake + a C++ compiler) or conda-forge.
+dlib-bin>=19.24
+face_recognition_models>=0.3.0
+numpy
+pandas
+pillow
+opencv-python-headless
+scikit-image
+scikit-learn>=1.3
+joblib
+qrcode[pil]
+supabase>=2.0
+pytest
